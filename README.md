@@ -92,7 +92,7 @@ If you liked using this project, or it has helped you in any way, I'd like you e
 git clone https://github.com/bilalabdulhadii/react-notes.git
 
 # Navigate to the project directory
-cd react-todo-list
+cd react-notes
 
 # Install dependencies
 npm install
